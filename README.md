@@ -1,8 +1,8 @@
 # SakuraScore · SakuraCat 纯净度选线
 
-在 macOS 菜单栏和跟随 SakuraCat 的小窗口中，比较节点的 IP 历史风险与下载速度。只显示最近 24 小时内通过 ChatGPT 和 Gemini 公开网页检查且纯净度 ≥ 75 分的线路。点击「使用」会切换整机代理线路，现有连接可能短暂中断。
+在 macOS 菜单栏和跟随 SakuraCat 的小窗口中，比较节点的 IP 历史风险与下载速度。只显示最近 24 小时内通过 ChatGPT 和 Gemini 公开网页检查且纯净度 ≥ 65 分的线路。点击「使用」会切换整机代理线路，现有连接可能短暂中断。
 
-**[下载 v1.0.1 · Apple 芯片 Mac（ZIP）](https://github.com/wenbochen1001/SakuraScore/releases/download/v1.0.1/SakuraScore-1.0.1-arm64.zip)** · [查看版本说明](https://github.com/wenbochen1001/SakuraScore/releases/latest)
+**[下载 v1.0.2 · Apple 芯片 Mac（ZIP）](https://github.com/wenbochen1001/SakuraScore/releases/download/v1.0.2/SakuraScore-1.0.2-arm64.zip)** · [查看版本说明](https://github.com/wenbochen1001/SakuraScore/releases/latest)
 
 请选择 Releases 中的 arm64.zip。GitHub 自动生成的 Source code 压缩包不含应用。独立社区项目，不附带订阅、节点或官方客户端。
 
@@ -25,9 +25,9 @@ flowchart LR
 ## 怎样看结果
 
 - 双站检测不登录、不发送消息，不能保证账号或模型可用。列表为空时请检查配置和网络。同时筛选节点地区及两站返回的服务端地区码，排除未知或不支持的地区。
-- 左侧纯净度为 100 减 IPPure 历史风险值。排序按纯净度 80%、速度 20% 综合计算，隐藏低于 75 分及无评分的线路。测速包含建连时间，使用 256 KiB 小文件，不代表峰值带宽。
+- 左侧纯净度为 100 减 IPPure 历史风险值。先检测阿根廷和日本，再检测其他地区。组内按默认列表从下往上检测，每批最多 3 条并行。排序按纯净度 80%、速度 20% 综合计算，隐藏低于 65 分及无评分的线路。测速包含建连时间，使用 256 KiB 小文件，不代表峰值带宽。
 - 卸载时先停止检测并退出应用，移除两个应用并撤销辅助功能权限。缓存与明文节点配置位于 `~/Library/Application Support/SakuraScore/`，请勿分享。
 
 仅限个人非商业使用。未经书面许可，禁止修改、转发安装包、镜像、销售或其他再分发。欢迎分享本项目链接。请阅读[个人使用许可](LICENSE)和[隐私说明](SECURITY.md)。
 
-ZIP SHA-256：`202a471463c59f2b0128e8196357efdfe13282475877b676708610da34c390e3`
+ZIP SHA-256：`9caacb02691a35bcd5178fa3b015196da374981885c482b5783bfde9cd938ce7`
